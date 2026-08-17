@@ -1,0 +1,6 @@
+{
+  "name": "Research Director: Systematic Review Suite",
+  "description": "Rigorous 12-phase systematic review synthesis platform, evidence matrix builder, adversarial multi-reviewer panel, PRISMA protocol, and LaTeX manuscript generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
